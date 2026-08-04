@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+torch
+matplotlib
+joblib
+tqdm
+pillow
+
+# System-level dependency (installed via apt, not pip):
+# libimage-exiftool-perl (ExifTool) — required for metadata extraction
